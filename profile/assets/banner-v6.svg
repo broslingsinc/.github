@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Broslings Inc. – From Bros To Bros">
+  <defs>
+    <pattern id="harlequin" width="60" height="100" patternUnits="userSpaceOnUse">
+      <polygon points="30,0 60,50 30,100 0,50" fill="#131313"/>
+    </pattern>
+    <radialGradient id="vignette" cx="0.5" cy="0.4" r="0.65">
+      <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="fade"><rect width="1200" height="360" fill="url(#vignette)"/></mask>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#e6e6e6"/>
+      <stop offset="1" stop-color="#8f8f8f"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="360" rx="18"/></clipPath>
+    <clipPath id="titleClip">
+      <text x="100" y="236" class="heavy" font-size="112" textLength="740" lengthAdjust="spacingAndGlyphs">BROSLINGS</text>
+    </clipPath>
+    <style>
+      .heavy { font-family: 'Arial Black', 'Helvetica Neue', Inter, 'Segoe UI', Arial, sans-serif; font-weight: 900; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .drift { animation: drift 30s linear infinite; }
+      @keyframes drift { to { transform: translate(-60px, -100px) } }
+      .breathe { animation: breathe 6s ease-in-out infinite; }
+      @keyframes breathe { 0%, 100% { opacity: .65 } 50% { opacity: 1 } }
+      .sweep { animation: sweep 6s ease-in-out infinite; }
+      @keyframes sweep { 0%, 15% { transform: translateX(-260px) } 65%, 100% { transform: translateX(1000px) } }
+      .dust { animation: dust 9s linear infinite; opacity: 0; }
+      @keyframes dust { 0% { transform: translateY(0); opacity: 0 } 20% { opacity: .8 } 100% { transform: translateY(-230px); opacity: 0 } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="360" fill="#000"/>
+    <g mask="url(#fade)">
+      <g class="drift"><rect width="1320" height="560" fill="url(#harlequin)"/></g>
+    </g>
+    <!-- spotlight from above -->
+    <polygon class="breathe" points="520,-10 680,-10 1040,360 160,360" fill="url(#beam)"/>
+    <!-- rising dust -->
+    <g fill="#fff">
+      <circle class="dust" cx="330" cy="340" r="1.6"/>
+      <circle class="dust" cx="460" cy="360" r="1.2" style="animation-delay:1.5s"/>
+      <circle class="dust" cx="590" cy="350" r="2"   style="animation-delay:3s"/>
+      <circle class="dust" cx="700" cy="360" r="1.3" style="animation-delay:4.5s"/>
+      <circle class="dust" cx="820" cy="345" r="1.7" style="animation-delay:6s"/>
+      <circle class="dust" cx="900" cy="360" r="1.1" style="animation-delay:7.5s"/>
+      <circle class="dust" cx="250" cy="355" r="1.2" style="animation-delay:2.2s"/>
+      <circle class="dust" cx="980" cy="350" r="1.5" style="animation-delay:5.2s"/>
+    </g>
+  </g>
+
+  <!-- frame -->
+  <rect x="0.5" y="0.5" width="1199" height="359" rx="18" fill="none" stroke="#fff" stroke-opacity=".12"/>
+
+  <!-- label -->
+  <text x="600" y="100" class="mono" font-size="14" letter-spacing="8" fill="#fff" fill-opacity=".75" text-anchor="middle">INDEPENDENT GAME STUDIO</text>
+
+  <!-- studio name -->
+  <text x="100" y="236" class="heavy" font-size="112" fill="url(#silver)" textLength="740" lengthAdjust="spacingAndGlyphs">BROSLINGS</text>
+  <g clip-path="url(#titleClip)">
+    <rect class="sweep" x="0" y="120" width="160" height="140" fill="url(#sweep)" transform="skewX(-20)"/>
+  </g>
+  <text x="870" y="236" class="heavy" font-size="112" fill="none" stroke="url(#silver)" stroke-width="2.5" textLength="230" lengthAdjust="spacingAndGlyphs">INC.</text>
+
+  <!-- slogan -->
+  <text x="600" y="300" class="heavy" font-size="24" letter-spacing="14" fill="#fff" text-anchor="middle">FROM BROS TO BROS</text>
+
+</svg>
