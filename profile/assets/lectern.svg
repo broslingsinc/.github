@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-label="Project Lectern – in development">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2a1c3a"/>
+      <stop offset="1" stop-color="#16111f"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d9a85b"/>
+      <stop offset="1" stop-color="#ffcf6e"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="barClip"><rect x="300" y="118" width="560" height="12" rx="6"/></clipPath>
+    <style>
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .shine { animation: sh 2.8s ease-in-out infinite; }
+      @keyframes sh { 0% { transform: translateX(-120px) } 100% { transform: translateX(620px) } }
+      .page { transform-box: fill-box; transform-origin: 0% 50%; animation: flip 5s ease-in-out infinite; }
+      @keyframes flip { 0%, 60% { transform: scaleX(1) } 80% { transform: scaleX(-1) } 100% { transform: scaleX(-1) } }
+      .blink { animation: bl 1.1s steps(1) infinite; }
+      @keyframes bl { 50% { opacity: 0 } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="180" rx="22" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="178" rx="21" fill="none" stroke="#d9a85b" stroke-opacity=".25"/>
+
+  <!-- book icon with a turning page -->
+  <g transform="translate(70 46)">
+    <path d="M90 10 C70 0 30 0 10 10 V86 C30 76 70 76 90 86 Z" fill="#5a3722"/>
+    <path d="M90 14 C72 6 34 6 16 14 V82 C34 74 72 74 90 82 Z" fill="#e3cb98"/>
+    <path d="M90 14 C108 6 146 6 164 14 V82 C146 74 108 74 90 82 Z" fill="#fff4da"/>
+    <path class="page" d="M90 14 C108 6 146 6 164 14 V82 C146 74 108 74 90 82 Z" fill="#f3e2bb" stroke="#b8935a" stroke-width="1"/>
+    <path d="M90 14 V82" stroke="#b8935a" stroke-width="1.5"/>
+    <path d="M10 10 C30 0 70 0 90 10 C110 0 150 0 170 10 V90 C150 80 110 80 90 90 C70 80 30 80 10 90 Z" fill="none" stroke="#8d5b3a" stroke-width="3"/>
+  </g>
+
+  <!-- title -->
+  <text x="300" y="72" class="serif" font-size="52" font-weight="700" fill="#f5e6c8" letter-spacing="8">LECTERN</text>
+  <rect x="650" y="40" width="140" height="28" rx="14" fill="none" stroke="#b39fcf" stroke-opacity=".7"/>
+  <text x="720" y="59" class="mono" font-size="13" fill="#b39fcf" text-anchor="middle" letter-spacing="1">working title</text>
+  <text x="300" y="104" class="mono" font-size="16" fill="#b39fcf">our first game · chapter one is being written<tspan class="blink" fill="#ffcf6e">_</tspan></text>
+
+  <!-- progress -->
+  <rect x="300" y="118" width="560" height="12" rx="6" fill="#ffffff" fill-opacity=".08"/>
+  <g clip-path="url(#barClip)">
+    <rect x="300" y="118" width="170" height="12" rx="6" fill="url(#bar)"/>
+    <rect class="shine" x="300" y="118" width="80" height="12" fill="url(#shine)"/>
+  </g>
+  <text x="880" y="129" class="mono" font-size="14" fill="#d9a85b">IN DEVELOPMENT</text>
+
+  <!-- tiny quill -->
+  <g transform="translate(1080 40) rotate(25)" opacity=".9">
+    <path d="M0 0 C30 20 34 70 10 100 C8 70 -6 40 0 0 Z" fill="#f5e6c8"/>
+    <path d="M2 10 L10 100" stroke="#d9a85b" stroke-width="2"/>
+  </g>
+</svg>
