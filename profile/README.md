@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner-v3.svg" alt="Broslings Inc. – From Bros To Bros" width="100%">
+  <img src="./assets/banner-v4.svg" alt="Broslings Inc. – From Bros To Bros" width="100%">
 </p>
 
 <p align="center">
@@ -8,5 +8,7 @@
 </p>
 
 <p align="center">
-  Now forging our first game – <a href="https://broslingsinc.itch.io/lectern"><b>Lectern</b></a>.
+  <a href="https://broslingsinc.itch.io/lectern">
+    <img src="./assets/lectern-card.svg" alt="Lectern – our first game, in development. View on itch.io" width="100%">
+  </a>
 </p>

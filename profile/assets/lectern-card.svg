@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="Lectern – our first game, in development. Play on itch.io">
+  <defs>
+    <pattern id="harlequin" width="60" height="100" patternUnits="userSpaceOnUse">
+      <polygon points="30,0 60,50 30,100 0,50" fill="#141414"/>
+    </pattern>
+    <linearGradient id="fadeGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.35" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="fade"><rect width="1200" height="200" fill="url(#fadeGrad)"/></mask>
+    <clipPath id="frame"><rect width="1200" height="200" rx="18"/></clipPath>
+    <style>
+      .heavy { font-family: 'Arial Black', 'Helvetica Neue', Inter, 'Segoe UI', Arial, sans-serif; font-weight: 900; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .drift { animation: drift 24s linear infinite; }
+      @keyframes drift { to { transform: translate(60px, -100px) } }
+      .pulse { animation: pulse 1.6s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: .25 } 50% { opacity: 1 } }
+      .nudge { animation: nudge 1.4s ease-in-out infinite; }
+      @keyframes nudge { 0%, 100% { transform: translateX(0) } 50% { transform: translateX(8px) } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="200" fill="#000"/>
+    <g mask="url(#fade)">
+      <g class="drift"><rect x="-60" y="0" width="1320" height="320" fill="url(#harlequin)"/></g>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="199" rx="18" fill="none" stroke="#fff" stroke-opacity=".2"/>
+
+  <!-- project -->
+  <text x="72" y="60" class="mono" font-size="14" letter-spacing="4" fill="#fff" fill-opacity=".6">N° 001 · OUR FIRST GAME</text>
+  <text x="68" y="138" class="heavy" font-size="84" fill="#fff" textLength="470" lengthAdjust="spacingAndGlyphs">LECTERN</text>
+  <circle class="pulse" cx="78" cy="166" r="5" fill="#fff"/>
+  <text x="94" y="171" class="mono" font-size="13" letter-spacing="4" fill="#fff" fill-opacity=".8">IN DEVELOPMENT</text>
+
+  <!-- call to action -->
+  <g>
+    <rect x="784" y="68" width="348" height="64" rx="4" fill="#000"/>
+    <rect x="784" y="68" width="348" height="64" rx="4" fill="none" stroke="#fff" stroke-width="2"/>
+    <text x="814" y="108" class="heavy" font-size="20" letter-spacing="3" fill="#fff">VIEW ON ITCH.IO</text>
+    <g class="nudge" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="square">
+      <path d="M1078 100 H1106"/>
+      <path d="M1096 90 L1106 100 L1096 110"/>
+    </g>
+  </g>
+</svg>
