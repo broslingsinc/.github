@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="./assets/banner-v6.svg" alt="Broslings Inc. – From Bros To Bros" width="100%">
+  <a href="https://broslingsinc.org">
+    <img src="./assets/banner-v6.svg" alt="Broslings Inc. – From Bros To Bros" width="100%">
+  </a>
 </p>
 
 <p align="center">
