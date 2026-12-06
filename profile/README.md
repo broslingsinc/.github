@@ -1,6 +1,5 @@
 <p align="center">
   <a href="https://broslingsinc.org/">
-    <img src="./assets/studio-banner.png" alt="Broslings Inc." width="100%"><br>
-    Studio website
+    <img src="./assets/studio-banner.png" alt="Visit broslingsinc.org" width="100%">
   </a>
 </p>
